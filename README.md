@@ -4,26 +4,26 @@ This repository documents my learning journey in Python-based data analysis and 
 
 Technologies & Libraries: 
 
-Python
-Jupyter Notebook
-NumPy
-Pandas
-Matplotlib
-Seaborn
-SciPy
+Python<br>
+Jupyter Notebook<br>
+NumPy<br>
+Pandas<br>
+Matplotlib<br>
+Seaborn<br>
+SciPy<br>
 
 # Key Learning Areas
 Throughout this course, I am developing practical skills in:
 
-Data exploration and preparation using Pandas and NumPy.
-Creating statistical visualizations using Matplotlib and Seaborn.
-Understanding distributions through histograms, boxplots, and density plots.
-Exploring relationships between numerical variables.
-Identifying correlations and patterns through multivariate visualization.
-Communicating insights using appropriate visual representations.
+Data exploration and preparation using Pandas and NumPy.<br>
+Creating statistical visualizations using Matplotlib and Seaborn.<br>
+Understanding distributions through histograms, boxplots, and density plots.<br>
+Exploring relationships between numerical variables.<br>
+Identifying correlations and patterns through multivariate visualization.<br>
+Communicating insights using appropriate visual representations.<br>
 
 About: 
-This repository serves as a record of my academic coursework and practical development in data visualization and analytics.
-Course: COIS3510 – Data Visualization
-Language: Python
-Environment: Jupyter Notebook
+This repository serves as a record of my academic coursework and practical development in data visualization and analytics.<br>
+Course: COIS3510 – Data Visualization<br>
+Language: Python<br>
+Environment: Jupyter Notebook<br>
